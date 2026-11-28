@@ -40,16 +40,6 @@ I build **scalable, production-ready web, desktop and mobile apps**, from Angula
 | [**ng-media-slider**](https://www.npmjs.com/package/ng-media-slider) · [repo](https://github.com/waleedabbas96/ng-media-slider) | Angular image & video slider with lightbox. Drop-in successor to ng-image-slider for **Angular 20–22**, zoneless or zone.js, SSR |
 | [**@optima-crm/shortcodes**](https://www.npmjs.com/package/@optima-crm/shortcodes) | WordPress-compatible `[shortcode]` parser for **Node.js**, with an optional **NestJS** integration |
 
-### 🧩 Things I've Built
-
-| Project | What it is | Stack |
-|---|---|---|
-| **BizCore ERP** | Multi-tenant ERP: orders, invoices, ledgers, accounting, BOM, manufacturing | NestJS, Prisma, PostgreSQL, React, Ant Design |
-| **Retail & Manufacturer POS** | Multi-office POS with serial numbers, barcodes, cash sessions, PDF invoices; Windows desktop app | NestJS, React, Electron |
-| **PDF Dock** | Android PDF toolkit: reader, merge/split, scanner, compress, Word → PDF, all on-device | Kotlin, Compose, Hilt, Room, ML Kit |
-| **MedFinder** | Clinic directory builder with a Chrome extension that captures Google Maps listings | Python, FastAPI, Chrome MV3 |
-
----
 
 ### 🛠️ Languages and Tools:
 
